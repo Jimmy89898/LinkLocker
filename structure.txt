@@ -1,0 +1,36 @@
+‘âàãªâãà  ¯ ¯®ª
+‘¥à¨©­ë© ­®¬¥à â®¬ : 848F-BCCE
+C:.
+³   go.mod
+³   main.go
+³   structure.txt
+³   
+ÃÄÄÄclients
+³   ÀÄÄÄtelegram
+³           telegram.go
+³           types.go
+³           
+ÃÄÄÄconsumer
+³   ³   consumer.go
+³   ³   
+³   ÀÄÄÄevent_consumer
+³           event_consumer.go
+³           
+ÃÄÄÄevents
+³   ³   type.go
+³   ³   
+³   ÀÄÄÄtelegram
+³           commands.go
+³           messages.go
+³           telegram.go
+³           
+ÃÄÄÄlib
+³   ÀÄÄÄe.go
+³           e
+³           
+ÀÄÄÄstorage
+    ³   storage.go
+    ³   
+    ÀÄÄÄfiles
+            files.go
+            
